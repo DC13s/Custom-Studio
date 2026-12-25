@@ -2,7 +2,7 @@
 
 Make a 3D game on Windows, then export it as a single `.exe` that anyone can run.
 
-> **This project is AI-generated.** I came up with the ideas, tested it and asked for changes. AI wrote the code. Because it was made with AI, I've made it open source: look at it, learn from it, fix it, or build something new with it.
+> **This project is AI-generated.** I came up with the ideas, tested it and asked for changes. AI wrote most of the code. Because it was made with AI, I've made it open source: look at it, learn from it, fix it, or build something new with it.
 
 ## Download
 
@@ -11,9 +11,8 @@ Get the latest version from the [Releases page](../../releases). There is nothin
 | File | What it is |
 | --- | --- |
 | `GameStudio.exe` | Build, test and export games |
-| `VFXStudio.exe` | Make visual effects for Game Studio and Roblox |
 
-Both need Windows 10 or 11 (64-bit). The files aren't signed, so Windows may show a warning the first time you open them.
+It needs Windows 10 or 11 (64-bit). The file isn't signed, so Windows may show a warning the first time you open it.
 
 ## Make a game in four steps
 
@@ -28,19 +27,14 @@ Exported games are saved in `Documents\Game Studio\Exports`. Players don't need 
 
 ## What's inside
 
-**Game Studio**
 - 10 templates, plus generated landscapes with villages, castles and caves
 - Tools for terrain, grass, roads, buildings and painting the ground
+- Grass you can draw yourself, with your own textures
 - Over 7,500 free models, and import for formats such as `glb`, `fbx` and `obj`
 - Characters, animation, cutscenes, quests, weather and lighting
+- Ready-made effects to place, such as fire, explosions, smoke and magic
 - Scripts in Luau, in a style close to Roblox
 - Characters that can talk using an AI model (GGUF) running on your own computer
-
-**VFX Studio**
-- Particles, beams, trails, 3D shapes and volumetric smoke and fire
-- Motion presets, recorded keyframes and shapes that morph into each other
-- Automatic flipbook sprite sheets
-- Opens and saves Roblox effects (`.rbxm` and `.rbxmx` in, `.rbxmx` out)
 
 ## Build it yourself
 
@@ -51,7 +45,7 @@ npm install
 sh build.sh
 ```
 
-This makes `GameStudio.exe` and `VFXStudio.exe`.
+This makes `GameStudio.exe`.
 
 | Folder or file | What it holds |
 | --- | --- |
@@ -66,10 +60,9 @@ The full manual is in [GUIDE.md](GUIDE.md).
 
 ## Known limits
 
-- This is a hobby project written by AI, so expect bugs. Save often and keep backups.
+- This is a hobby project written by AI. **Bugs are expected**, so save often and keep backups.
 - It only runs on Windows.
 - Big maps, ray tracing and heavy smoke need a good graphics card. You can lower the quality in Settings.
-- Roblox can't show everything VFX Studio can. Smoke and 3D shapes become flat flipbooks there.
 
 ## Contributing
 
@@ -79,8 +72,8 @@ AI-written contributions are fine too. Please test them first.
 
 ## License and credits
 
-The code is open source. See [LICENSE](LICENSE) for the terms.
+The code is open source.
 
-Game Studio uses work by other people, including three.js, Rapier, CodeMirror, wllama, llama.cpp and EZ-Tree, and models by Kenney, Quaternius and Kay Lousberg. Those parts keep their own licenses, listed in [`web/licenses.txt`](web/licenses.txt).
+Game Studio uses work by other people, including three.js, Rapier, CodeMirror, wllama, llama.cpp and EZ-Tree, and models by Kenney, Quaternius and Kay Lousberg. Those parts keep their own licenses.
 
 Not affiliated with or endorsed by Roblox.
